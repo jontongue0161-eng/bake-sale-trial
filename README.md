@@ -1,3 +1,3 @@
-# Bake Sale
+# Weekend Bakes
 
-The plan for our Saturday stall.
+The recipes we make on Saturdays.
